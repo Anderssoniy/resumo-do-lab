@@ -41,8 +41,3 @@ Este curso me proporcionou uma **base sólida sobre computação em nuvem**, ent
 📌 Em breve: aqui adicionarei meu certificado oficial de conclusão do **AZ-900**.  
 
 ---
-
-## 🚀 Próximos Passos
-- Estudar **DP-900 – Fundamentos de Dados no Azure**  
-- Praticar com projetos de análise de dados e dashboards (Power BI + Azure)  
-- Evoluir para **DP-203 – Engenharia de Dados no Azure**  
